@@ -56,6 +56,16 @@ A lighting and décor store with a showroom in New York. Shoppers browse by room
 
 **Laravel · Filament · React · TypeScript · Tailwind CSS**: [exceptionallighting.com](https://exceptionallighting.com)
 
+### Wo & Wann
+
+The website of a German staffing platform that connects nursing homes with caregivers, for short-notice shifts. In German, English and Turkish, built together with a colleague.
+
+<p>
+  <a href="https://woundwann.de"><img src="assets/woundwann-home.webp" width="50%" alt="The Wo &amp; Wann home page on a computer and a phone, in German"></a><a href="https://woundwann.de"><img src="assets/woundwann-how.webp" width="50%" alt="The section that explains the steps for nursing homes and for caregivers"></a>
+</p>
+
+**React · TypeScript · Tailwind CSS · Framer Motion**: [woundwann.de](https://woundwann.de)
+
 ### Maladh al-Muttaqin · ملاذ المتّقين
 
 A free Quran app with prayer times and the adhan, adhkar and hadith. It has no ads, no account and no tracking, and the pages turn like paper.
