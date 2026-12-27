@@ -36,6 +36,26 @@ A shipping company that moves parcels between the cities of Syria. I built its p
 
 **Laravel · Filament · React · TypeScript**: [fatihcargo.com](https://fatihcargo.com)
 
+### B&S Lighting
+
+The online store of a lighting, furniture and décor showroom in the US. The home page opens on a ring of products that unrolls as you scroll, and leads into categories, collections and catalogs, in light and dark themes.
+
+<p>
+  <a href="https://bandslighting.com"><img src="assets/bs-home.webp" width="50%" alt="The B&amp;S Lighting home page on a computer and a phone, with products arranged in a ring"></a><a href="https://bandslighting.com"><img src="assets/bs-new.webp" width="50%" alt="New arrivals on the B&amp;S Lighting site in the dark theme"></a>
+</p>
+
+**Laravel · Filament · React · TypeScript · Tailwind CSS**: [bandslighting.com](https://bandslighting.com)
+
+### Exceptional Lighting
+
+A lighting and décor store with a showroom in New York. Shoppers browse by room, switch a chandelier on and off, and use a light studio that shows the same room at different color temperatures.
+
+<p>
+  <a href="https://exceptionallighting.com"><img src="assets/exceptional-home.webp" width="50%" alt="The Exceptional Lighting home page in the dark theme, with a lit crystal chandelier"></a><a href="https://exceptionallighting.com"><img src="assets/exceptional-studio.webp" width="50%" alt="The light studio, with a slider that sets the color temperature of a living room"></a>
+</p>
+
+**Laravel · Filament · React · TypeScript · Tailwind CSS**: [exceptionallighting.com](https://exceptionallighting.com)
+
 ### Maladh al-Muttaqin · ملاذ المتّقين
 
 A free Quran app with prayer times and the adhan, adhkar and hadith. It has no ads, no account and no tracking, and the pages turn like paper.
