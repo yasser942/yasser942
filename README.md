@@ -14,7 +14,29 @@ I'm a computer engineer and a graduate of Dokuz Eylül University in İzmir. I b
 
 I work in **Arabic**, **English** and **Turkish**, and most of my interfaces are designed right to left from the first screen.
 
-## Maladh al-Muttaqin · ملاذ المتّقين
+## Selected work
+
+### Anas Academy · أكاديمية أنس للغة التركية
+
+A learning platform that teaches Turkish to Arabic speakers: five levels and 127 lessons, with video, interactive exercises, quizzes, a library and progress tracking. Anas teaches; I programmed the app, the platform and the website.
+
+<p>
+  <a href="https://anas-academy.online"><img src="assets/anas-web.webp" width="50%" alt="The Anas Academy website on a computer and a phone"></a><a href="https://anas-academy.online"><img src="assets/anas-app.webp" width="50%" alt="Three screens of the Anas Academy app: study activity, home, and the lessons of a unit"></a>
+</p>
+
+**Laravel · Filament · React Native · Expo**: [anas-academy.online](https://anas-academy.online)
+
+### Al-Fatih Cargo · الفاتح لشحن البضائع والأمانات
+
+A shipping company that moves parcels between the cities of Syria. I built its public website, where people track a shipment, look up prices by town and find the nearest branch, and I'm part of the team behind its shipping system.
+
+<p>
+  <a href="https://fatihcargo.com"><img src="assets/fatih-web.webp" width="50%" alt="The Al-Fatih Cargo website on a computer and a phone, with shipment tracking"></a><a href="https://fatihcargo.com"><img src="assets/fatih-branches.webp" width="50%" alt="The branch finder on the Al-Fatih Cargo website, a map of branches across Syria"></a>
+</p>
+
+**Laravel · Filament · React · TypeScript**: [fatihcargo.com](https://fatihcargo.com)
+
+### Maladh al-Muttaqin · ملاذ المتّقين
 
 A free Quran app with prayer times and the adhan, adhkar and hadith. It has no ads, no account and no tracking, and the pages turn like paper.
 
@@ -24,6 +46,26 @@ A free Quran app with prayer times and the adhan, adhkar and hadith. It has no a
 
 - **Android**, built with React Native and Expo: [download the APK](https://github.com/yasser942/maladh-releases/releases/latest)
 - **Mac**, a native SwiftUI app with page turns drawn in Metal: [download the DMG](https://github.com/yasser942/maladh-mac-releases/releases/latest)
+
+### Kamerati · كاميرتي
+
+A lighter replacement for the maker's app for dual-lens iCSee cameras. It connects straight to the camera, with no account and no server in between: live view from both lenses, a joystick to turn the camera, two-way talk, recordings and motion alerts.
+
+<p>
+  <img src="assets/camera-mac.webp" width="50%" alt="Kamerati on the Mac and on a phone, showing an illustrated street scene"><img src="assets/camera-android.webp" width="50%" alt="Kamerati on Android: card recordings, live view with controls, and a motion alert">
+</p>
+
+**Flutter and Kotlin on Android · SwiftUI on the Mac**
+
+### Home Inverter Monitor · إنفرتر البيت
+
+A small C program that runs in a container inside a MikroTik router and reads a solar inverter every two seconds, instead of about every five minutes in the maker's app. It serves a live page whose sky follows the sun, keeps the last 24 hours, and sends Telegram alerts. Readings and history carry on when the internet is down.
+
+<p>
+  <img src="assets/inverter-day.webp" width="50%" alt="The live inverter page by day, with the sun powering the house and charging the battery"><img src="assets/inverter-night.webp" width="50%" alt="The same page at night, with the house running on the battery">
+</p>
+
+**C · a container on RouterOS · plain HTML and JavaScript**
 
 ## What I build with
 
