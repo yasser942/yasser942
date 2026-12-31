@@ -89,10 +89,10 @@ A lighter replacement for the maker's app for dual-lens iCSee cameras. It connec
 
 ### Home Inverter Monitor · إنفرتر البيت
 
-A small C program that runs in a container inside a MikroTik router and reads a solar inverter every two seconds, instead of about every five minutes in the maker's app. It serves a live page whose sky follows the sun, keeps the last 24 hours, and sends Telegram alerts. Readings and history carry on when the internet is down.
+A small C program that runs in a container inside a MikroTik router and reads a solar inverter every two seconds, instead of about every five minutes in the maker's app. Its live page shows the house cut open, with energy moving between the sun, the grid, the battery and the rooms, under a sky that follows the real sun. It also keeps a log of every day, changes the inverter's settings and sends Telegram alerts. Readings and history carry on when the internet is down.
 
 <p>
-  <img src="assets/inverter-day.webp" width="50%" alt="The live inverter page by day, with the sun powering the house and charging the battery"><img src="assets/inverter-night.webp" width="50%" alt="The same page at night, with the house running on the battery">
+  <img src="assets/inverter-day.webp" width="50%" alt="The live inverter page by day on a computer and a phone: a house cut open, with the sun powering it and charging the battery"><img src="assets/inverter-night.webp" width="50%" alt="The same page at night in the dark theme, with the house running on the battery">
 </p>
 
 **C · a container on RouterOS · plain HTML and JavaScript**
